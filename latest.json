@@ -1,0 +1,10 @@
+{
+  "version": "0.3.1",
+  "pub_date": "2026-12-16T00:30:37.913Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/sunset-utopia/calendar-studio-releases/releases/download/v0.3.1/Calendar-Studio-0.3.1-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkKUlVSNWdZNkthM1Y2RUluU3hDOVpSOUpYNWNRaHV4akFJTE1aQ1NncmpJWEl4ZVN1OTBHTlp0UlVGdG5qb25jdERQaXhlMHpSRXMyOExmZ1lQTi81UmJ6RlB6U3Z1WkFxK0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHZlcnNpb246MC4zLjEKR0ZxYkY3WDdzbEgrYWR6WUFRS0kwVUdiNTF3S2ZZSUFNa2VnYTdZaXdzRTE5b3c1TCswQjI2alF0bXFFaFRWcDZRQk5YL3FlTWFYVlRsalE3dmFhRFE9PQo="
+    }
+  }
+}
