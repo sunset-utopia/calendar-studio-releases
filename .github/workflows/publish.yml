@@ -1,0 +1,23 @@
+name: Publish verified Windows build
+on:
+  push:
+    branches: [publish-v0.5.6]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check and publish release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          echo '84f6416ed1f993edf725a013687a05c726781288718ca032ba8e4c03a77c58a9  Calendar-Studio-0.5.6-Setup.exe' | sha256sum -c -
+          echo '43f72a3425d15843a1c725b4b8244b63b49d19da30d43edabbfbbfa8c2934791  latest.json' | sha256sum -c -
+          test "$(gh api repos/sunset-utopia/calendar-studio-releases/releases/489594407 --jq .draft)" = true
+          gh release upload v0.5.6 Calendar-Studio-0.5.6-Setup.exe latest.json
+          gh release edit v0.5.6 --draft=false
