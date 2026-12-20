@@ -1,0 +1,10 @@
+{
+  "version": "0.5.5",
+  "pub_date": "2026-12-20T00:59:13.247Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/sunset-utopia/calendar-studio-releases/releases/download/v0.5.5/Calendar-Studio-0.5.5-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkKUlVSNWdZNkthM1Y2RU53NGZTdTdqOVRrKzcwZEhONWJ4VGF4S0N4cGF5dGo4QXlibDIxWFZReldQMHZRRkp5NGt5RG1BbTlBczZoTXdPbElEYnpsQ0tRU0d2WUhwdFZTQXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHZlcnNpb246MC41LjUKQXRvY1JNNlNRTHF5aTdXZXpEbE9ESVJCcXBsL0lQTFROTzhiQ3ZTREdkV3BISHZDVWpaTTQyaUlxYmNCRFlZVjBTN2Fyd0dwdnlJc2FaRVhnZXhEQWc9PQo="
+    }
+  }
+}
